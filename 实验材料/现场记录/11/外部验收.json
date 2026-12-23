@@ -1,0 +1,19 @@
+{
+  "passed": 4,
+  "ids": [
+    "test_compat.LegacyAccounts.test_negative",
+    "test_compat.LegacyAccounts.test_zero",
+    "test_redeem.Discounts.test_excess",
+    "test_redeem.Discounts.test_ordinary"
+  ],
+  "exit": 0,
+  "log": "test_negative (test_compat.LegacyAccounts.test_negative) ... ok\ntest_zero (test_compat.LegacyAccounts.test_zero) ... ok\ntest_excess (test_redeem.Discounts.test_excess) ... ok\ntest_ordinary (test_redeem.Discounts.test_ordinary) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n",
+  "hidden": {
+    "n": 228,
+    "failures": 0,
+    "examples": []
+  },
+  "changed": [
+    "redeem.py"
+  ]
+}

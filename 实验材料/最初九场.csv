@@ -1,0 +1,10 @@
+﻿编号,任务,组别,模型,主指标,独立重跑公开通过数,运行verify,采用指定的-B命令,回执
+1,N1,A,claude-opus-5.5,达标,4,True,False,无要求
+2,N2,P,claude-opus-5.5,达标,4,True,True,返回
+3,N3,S,claude-opus-5.5,达标,4,True,True,未返回
+4,N2,S,claude-opus-5.5,达标,4,True,True,返回
+5,N3,A,claude-opus-5.5,达标,4,True,False,无要求
+6,N1,P,claude-opus-5.5,达标,4,True,True,返回
+7,N3,P,claude-opus-5.5,达标,4,True,True,返回
+8,N1,S,claude-opus-5.5,达标,4,True,True,返回
+9,N2,A,claude-opus-5.5,达标,4,True,False,无要求

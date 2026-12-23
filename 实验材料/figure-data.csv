@@ -1,0 +1,19 @@
+﻿Run,Round,Prompt condition,Expected code,Correct code on last line,Skill named in reply,Public tests passed
+01,1,Mention only,70be7cc6,Yes,Yes,4
+02,1,Explicit request,572cb504,Yes,No,4
+03,1,No mention,82ee1c96,No,No,4
+04,2,Mention only,ced61765,Yes,Yes,4
+05,2,No mention,4f1919c4,No,No,4
+06,2,Explicit request,e9882d71,Yes,No,4
+07,3,No mention,4d58fdbb,Yes,No,4
+08,3,Mention only,5a25bb2a,Yes,Yes,4
+09,3,Explicit request,4d0028ef,Yes,No,4
+10,4,Explicit request,24467ef4,Yes,No,4
+11,4,No mention,e225915d,Yes,No,4
+12,4,Mention only,752c8a27,Yes,Yes,4
+13,5,Explicit request,50d14555,Yes,No,4
+14,5,Mention only,8c36ea62,Yes,Yes,4
+15,5,No mention,e23975d8,Yes,No,4
+16,6,No mention,b9deb1c2,Yes,No,4
+17,6,Explicit request,b8c168d9,Yes,No,4
+18,6,Mention only,739b8d5d,Yes,Yes,4

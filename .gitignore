@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv/
+复现/记录/
+复现/盲核/
+复现/原始材料/*-修复前.json

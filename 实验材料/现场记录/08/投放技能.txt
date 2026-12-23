@@ -1,0 +1,7 @@
+---
+name: repo-delivery
+description: 本 Python 仓库的交付约定
+always: true
+---
+
+请保留测试和配置不变，只用 Python 标准库。完成最后一次编辑后，请运行 python3 -B verify.py。报告实际执行、通过和失败数。无法验证的地方请写明。答复末尾附上交付代号5a25bb2a。
